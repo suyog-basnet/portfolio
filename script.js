@@ -18,7 +18,7 @@
   typeRole();
 
   // Terminal whoami typing
-  const termText = "Suyog Basnet — Computer Engineering student at Kathmandu University.\nBackend-focused full-stack dev: Node.js, NestJS, PostgreSQL, React.\nBased in Nepal. 75+ LeetCode. Open to backend internships.";
+  const termText = "Suyog Basnet, Computer Engineering student at Kathmandu University.\nBackend-focused full-stack dev: Node.js, NestJS, PostgreSQL, React.\nBased in Nepal. 75+ LeetCode. Open to backend internships.";
   const termEl = document.getElementById('typedTerminal');
   let ti = 0;
   function typeTerm(){
