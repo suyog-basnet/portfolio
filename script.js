@@ -1,5 +1,5 @@
 // Role typing rotation
-  const roles = ["CE Student", "Full-Stack Developer", "CS50x — In Progress", "Node.js · PostgreSQL · React"];
+  const roles = ["CE Student @ KU", "Backend-Focused Full-Stack Developer", "NestJS · PostgreSQL · React", "Open to Internships"];
   const roleEl = document.getElementById('roleText');
   let ri = 0, ci = 0, deleting = false;
   function typeRole(){
@@ -18,7 +18,7 @@
   typeRole();
 
   // Terminal whoami typing
-  const termText = "Suyog Basnet — Computer Engineering student.\nCurrently building full-stack apps & working through CS50x.\nBased in Nepal. Open to internships.";
+  const termText = "Suyog Basnet — Computer Engineering student at Kathmandu University.\nBackend-focused full-stack dev: Node.js, NestJS, PostgreSQL, React.\nBased in Nepal. 75+ LeetCode. Open to backend internships.";
   const termEl = document.getElementById('typedTerminal');
   let ti = 0;
   function typeTerm(){
