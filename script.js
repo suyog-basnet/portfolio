@@ -35,3 +35,11 @@
     entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
   }, {threshold:0.15});
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // Upgrade bundled GitHub stats snapshot to live data when the endpoint is reachable
+  const githubStatsImg = document.getElementById('githubStatsImg');
+  if(githubStatsImg && githubStatsImg.dataset.liveSrc){
+    const liveStats = new Image();
+    liveStats.onload = ()=>{ githubStatsImg.src = githubStatsImg.dataset.liveSrc; };
+    liveStats.src = githubStatsImg.dataset.liveSrc;
+  }
